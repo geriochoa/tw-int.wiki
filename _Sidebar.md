@@ -1,5 +1,5 @@
 # Navigation Menu
 
-- [[Home|wiki]]
+- [[Home]]
 - [[Architecture]]
-- [[Configuration]]
+- [[How to Configure | Configuration]]
