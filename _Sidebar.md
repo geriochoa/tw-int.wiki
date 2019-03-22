@@ -1,0 +1,4 @@
+# Navigation Menu
+
+- [[Architecture]]
+- [[Configuration]]
